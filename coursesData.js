@@ -1,0 +1,60 @@
+const coursesData = [
+    {category: "web hindi", badge: "Bestseller", videoId: "l1EssrLxt7E", title: "Complete Web Development - HTML CSS JavaScript", lang: "Hindi", desc: "HTML, CSS, aur JavaScript seekhein complete beginner se advanced tak", weeks: 12, lessons: 48, rating: 4.8},
+    {category: "web urdu", badge: "Urdu", videoId: "BsDoLVMnmZs", title: "HTML CSS Tutorial in Urdu/Hindi", lang: "Urdu", desc: "Web development ki bunyadi taleem Urdu mein", weeks: 8, lessons: 32, rating: 4.9},
+    {category: "web hindi", badge: "", videoId: "RGKi6LSPDLU", title: "React JS Full Course in Hindi", lang: "Hindi", desc: "Modern React development complete guide", weeks: 10, lessons: 45, rating: 4.9},
+    {category: "web hindi", badge: "", videoId: "hKB-YGF14SY", title: "JavaScript Tutorial for Beginners - Hindi", lang: "Hindi", desc: "JavaScript basics se advanced concepts tak", weeks: 8, lessons: 40, rating: 4.7},
+    {category: "web urdu", badge: "Urdu", videoId: "mJgBOIoGihA", title: "Node.js Complete Course - Urdu", lang: "Urdu", desc: "Backend development Node.js ke sath", weeks: 10, lessons: 42, rating: 4.8},
+    {category: "web hindi", badge: "", videoId: "6mbwJ2xhgzM", title: "CSS Complete Course - Hindi", lang: "Hindi", desc: "CSS3 aur modern styling techniques", weeks: 6, lessons: 30, rating: 4.6},
+    {category: "web hindi", badge: "Popular", videoId: "vpAJ0s5S2t0", title: "Bootstrap 5 Tutorial - Hindi", lang: "Hindi", desc: "Responsive websites banayein Bootstrap se", weeks: 4, lessons: 20, rating: 4.7},
+    {category: "web urdu", badge: "Urdu", videoId: "W6NZfCO5SIk", title: "PHP MySQL Tutorial - Urdu", lang: "Urdu", desc: "Dynamic websites PHP aur MySQL se", weeks: 12, lessons: 50, rating: 4.8},
+    {category: "web hindi", badge: "", videoId: "KtL-SQ20Q0s", title: "Vue.js Complete Tutorial - Hindi", lang: "Hindi", desc: "Progressive JavaScript framework", weeks: 8, lessons: 35, rating: 4.6},
+    {category: "web hindi", badge: "New", videoId: "Sklc_fQBmcs", title: "Next.js Full Course - Hindi", lang: "Hindi", desc: "React framework for production", weeks: 10, lessons: 40, rating: 4.9},
+    
+    {category: "ai hindi", badge: "Bestseller", videoId: "gmvvaobm7eQ", title: "Machine Learning Complete Course - Hindi", lang: "Hindi", desc: "Python aur ML algorithms ko Hindi mein samjhein", weeks: 16, lessons: 64, rating: 5.0},
+    {category: "ai urdu", badge: "Urdu", videoId: "bmmQA8A-yUA", title: "Python Programming - Urdu/Hindi", lang: "Urdu", desc: "Python programming ki mukammal taleem", weeks: 12, lessons: 50, rating: 4.8},
+    {category: "ai hindi", badge: "Popular", videoId: "WFr2WgN9_xE", title: "Data Science Complete Course - Hindi", lang: "Hindi", desc: "Data analysis aur visualization", weeks: 14, lessons: 55, rating: 4.9},
+    {category: "ai hindi", badge: "", videoId: "DKSZHN7jftI", title: "Deep Learning Tutorial - Hindi", lang: "Hindi", desc: "Neural networks aur deep learning", weeks: 12, lessons: 48, rating: 4.7},
+    {category: "ai urdu", badge: "Urdu", videoId: "rfscVS0vtbw", title: "Artificial Intelligence - Urdu", lang: "Urdu", desc: "AI concepts aur applications", weeks: 10, lessons: 40, rating: 4.6},
+    {category: "ai hindi", badge: "", videoId: "7eh4d6sabA0", title: "TensorFlow Tutorial - Hindi", lang: "Hindi", desc: "Deep learning framework", weeks: 8, lessons: 35, rating: 4.8},
+    {category: "ai hindi", badge: "New", videoId: "aircAruvnKk", title: "Neural Networks Explained - Hindi", lang: "Hindi", desc: "Neural networks ki complete understanding", weeks: 6, lessons: 25, rating: 4.9},
+    {category: "ai urdu", badge: "Urdu", videoId: "7O60HOZRLng", title: "Data Analysis with Python - Urdu", lang: "Urdu", desc: "Pandas aur NumPy ke sath data analysis", weeks: 8, lessons: 32, rating: 4.7},
+    
+    {category: "design hindi", badge: "Popular", videoId: "kbZejnPXyLM", title: "UI/UX Design Complete Course - Figma", lang: "Hindi", desc: "Figma se professional designs banana seekhein", weeks: 10, lessons: 40, rating: 4.7},
+    {category: "design urdu", badge: "Urdu", videoId: "yRpLlJmRo2w", title: "Graphic Design Basics - Urdu", lang: "Urdu", desc: "Design fundamentals aur principles", weeks: 8, lessons: 35, rating: 4.7},
+    {category: "design hindi", badge: "", videoId: "yRpLlJmRo2w", title: "Photoshop Basics Tutorial - Hindi", lang: "Hindi", desc: "Adobe Photoshop basics seekhein", weeks: 10, lessons: 42, rating: 4.8},
+    {category: "design hindi", badge: "Bestseller", videoId: "RGKi6LSPDLU", title: "Web Design Complete - Hindi", lang: "Hindi", desc: "Modern web design principles", weeks: 4, lessons: 20, rating: 4.6},
+    {category: "design urdu", badge: "Urdu", videoId: "BsDoLVMnmZs", title: "Logo Design Course - Urdu", lang: "Urdu", desc: "Professional logo design techniques", weeks: 6, lessons: 25, rating: 4.7},
+    {category: "design hindi", badge: "", videoId: "c9Wg6Cb_YlU", title: "Illustrator Tutorial - Hindi", lang: "Hindi", desc: "Vector graphics aur illustrations", weeks: 8, lessons: 35, rating: 4.8},
+    {category: "design hindi", badge: "New", videoId: "l1EssrLxt7E", title: "Web Design Masterclass - Hindi", lang: "Hindi", desc: "Modern web design principles", weeks: 12, lessons: 48, rating: 4.9},
+    {category: "design urdu", badge: "Urdu", videoId: "YqQx75OPRa0", title: "Color Theory for Designers - Urdu", lang: "Urdu", desc: "Colors ka sahi istemal design mein", weeks: 4, lessons: 18, rating: 4.6},
+    
+    {category: "mobile hindi", badge: "", videoId: "ANdSdIlgsEw", title: "React Native Complete Tutorial - Hindi", lang: "Hindi", desc: "Cross-platform mobile apps banayein React Native se", weeks: 14, lessons: 56, rating: 4.6},
+    {category: "mobile hindi", badge: "Popular", videoId: "0-S5a0eXPoc", title: "Flutter Complete Course - Hindi", lang: "Hindi", desc: "Beautiful mobile apps Flutter se", weeks: 12, lessons: 50, rating: 4.8},
+    {category: "mobile urdu", badge: "Urdu", videoId: "ANdSdIlgsEw", title: "Android Development - Urdu", lang: "Urdu", desc: "Native Android apps development", weeks: 16, lessons: 60, rating: 4.7},
+    {category: "mobile hindi", badge: "", videoId: "fis26HvvDII", title: "iOS Development Swift - Hindi", lang: "Hindi", desc: "iPhone apps banayein Swift se", weeks: 14, lessons: 55, rating: 4.8},
+    {category: "mobile hindi", badge: "New", videoId: "qzA6A2QuPNM", title: "Kotlin for Android - Hindi", lang: "Hindi", desc: "Modern Android development", weeks: 10, lessons: 42, rating: 4.7},
+    {category: "mobile urdu", badge: "Urdu", videoId: "mJ3bGvy0WAY", title: "Mobile App Design - Urdu", lang: "Urdu", desc: "Mobile UI/UX design principles", weeks: 6, lessons: 28, rating: 4.6},
+    
+    {category: "web hindi", badge: "", videoId: "ZxKM3DCV2kE", title: "TypeScript Tutorial - Hindi", lang: "Hindi", desc: "JavaScript with types", weeks: 6, lessons: 28, rating: 4.7},
+    {category: "web hindi", badge: "", videoId: "yfoY53QXEnI", title: "MongoDB Tutorial - Hindi", lang: "Hindi", desc: "NoSQL database complete guide", weeks: 8, lessons: 35, rating: 4.8},
+    {category: "web urdu", badge: "Urdu", videoId: "qw--VYLpxG4", title: "Express.js Complete Course - Urdu", lang: "Urdu", desc: "Node.js web framework", weeks: 8, lessons: 32, rating: 4.7},
+    {category: "web hindi", badge: "", videoId: "SBmSRK3feww", title: "REST API Development - Hindi", lang: "Hindi", desc: "RESTful APIs banana seekhein", weeks: 6, lessons: 25, rating: 4.8},
+    {category: "web hindi", badge: "Popular", videoId: "RGOj5yH7evk", title: "Git & GitHub Tutorial - Hindi", lang: "Hindi", desc: "Version control mastery", weeks: 4, lessons: 18, rating: 4.9},
+    {category: "web urdu", badge: "Urdu", videoId: "apGV9Kg7ics", title: "WordPress Development - Urdu", lang: "Urdu", desc: "WordPress se websites banayein", weeks: 10, lessons: 40, rating: 4.6},
+    
+    {category: "ai hindi", badge: "", videoId: "tPYj3fFJGjk", title: "Natural Language Processing - Hindi", lang: "Hindi", desc: "NLP aur text processing", weeks: 10, lessons: 42, rating: 4.8},
+    {category: "ai hindi", badge: "", videoId: "Gv9_4yMHFhI", title: "Computer Vision - Hindi", lang: "Hindi", desc: "Image processing aur CV", weeks: 12, lessons: 48, rating: 4.7},
+    {category: "ai urdu", badge: "Urdu", videoId: "zxQyTK8quyY", title: "Data Structures - Urdu", lang: "Urdu", desc: "DSA complete course", weeks: 14, lessons: 55, rating: 4.9},
+    {category: "ai hindi", badge: "", videoId: "8mAITcNt710", title: "Algorithms Tutorial - Hindi", lang: "Hindi", desc: "Problem solving techniques", weeks: 12, lessons: 50, rating: 4.8},
+    
+    {category: "design hindi", badge: "", videoId: "UB1O30fR-EE", title: "After Effects Tutorial - Hindi", lang: "Hindi", desc: "Motion graphics aur animation", weeks: 10, lessons: 40, rating: 4.7},
+    {category: "design hindi", badge: "", videoId: "3_8LPjE_BGU", title: "Premiere Pro Complete - Hindi", lang: "Hindi", desc: "Video editing mastery", weeks: 8, lessons: 35, rating: 4.8},
+    {category: "design urdu", badge: "Urdu", videoId: "YqQx75OPRa0", title: "3D Design Blender - Urdu", lang: "Urdu", desc: "3D modeling aur rendering", weeks: 12, lessons: 48, rating: 4.6},
+    
+    {category: "web hindi", badge: "", videoId: "EerdGm-ehJQ", title: "Tailwind CSS - Hindi", lang: "Hindi", desc: "Utility-first CSS framework", weeks: 4, lessons: 20, rating: 4.8},
+    {category: "web hindi", badge: "", videoId: "W6NZfCO5SIk", title: "SASS Tutorial - Hindi", lang: "Hindi", desc: "CSS preprocessor", weeks: 4, lessons: 18, rating: 4.6},
+    {category: "web urdu", badge: "Urdu", videoId: "mJgBOIoGihA", title: "GraphQL Complete - Urdu", lang: "Urdu", desc: "Modern API development", weeks: 6, lessons: 28, rating: 4.7},
+    {category: "web hindi", badge: "", videoId: "PWadEeOuqoY", title: "Redux Toolkit - Hindi", lang: "Hindi", desc: "State management for React", weeks: 6, lessons: 25, rating: 4.8},
+    
+    {category: "mobile hindi", badge: "", videoId: "qzA6A2QuPNM", title: "Firebase for Mobile - Hindi", lang: "Hindi", desc: "Backend as a service", weeks: 8, lessons: 32, rating: 4.7}
+];
